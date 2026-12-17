@@ -24,3 +24,4 @@
 #include "dot15d4/deletesuperframe.hpp"
 #include "dot15d4/setchm.hpp"
 #include "dot15d4/discoveredcomm.hpp"
+#include "dot15d4/networkkey.hpp"

@@ -40,6 +40,7 @@ typedef enum {
     WHAD_DOT15D4_UPDATE_SUPERFRAME=dot15d4_Message_update_superframe_tag, 
     WHAD_DOT15D4_DEL_SUPERFRAME=dot15d4_Message_del_superframe_tag, 
     WHAD_DOT15D4_SET_CHANNEL_MAP=dot15d4_Message_set_chm_tag, 
+    WHAD_DOT15D4_NWK_KEY=dot15d4_Message_set_nwk_key_tag,
 
     /* TSCH related notifications, included in version 3. */
     WHAD_DOT15D4_DISCOVERED_COMMUNICATION = dot15d4_Message_discovered_comm_tag
@@ -202,7 +203,8 @@ whad_result_t whad_dot15d4_set_chm(Message *p_message, uint32_t channel_map);
 whad_result_t whad_dot15d4_set_chm_parse(Message *p_message, uint32_t *p_channel_map);
 whad_result_t whad_dot15d4_discovered_comm(Message *p_message, uint64_t slot, uint32_t offset, uint8_t *p_packet, uint32_t length);
 whad_result_t whad_dot15d4_discovered_comm_parse(Message *p_message, uint64_t *p_slot, uint32_t *p_offset, uint8_t *p_packet, uint32_t *p_length);
-
+whad_result_t whad_dot15d4_set_network_key(Message *p_message, const uint8_t *key);
+whad_result_t whad_dot15d4_set_network_key_parse(Message *p_messsage, uint8_t *key);
 #ifdef __cplusplus
 }
 #endif
