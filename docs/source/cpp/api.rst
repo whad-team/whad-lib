@@ -14,6 +14,7 @@ The C API is composed of multiple files:
     - ``inc/cpp/common.hpp``: header file related to the WHAD device discovery process
     - ``inc/cpp/message.hpp``: header file defining our base message class
     - ``inc/cpp/discovery/``: header files related to WHAD generic messages
+    - ``inc/cpp/ant/``: header file related to WHAD ANT domain messages
     - ``inc/cpp/ble/``: header file related to WHAD BLE domain messages
     - ``inc/cpp/discovery/``: header files related to WHAD generic messages
     - ``inc/cpp/dot15d4/``: header file related to WHAD IEEE 802.15.4 domain messages
@@ -26,6 +27,7 @@ The C API is composed of multiple files:
     - ``src/cpp/common.cpp``: common WHAD classes
     - ``src/cpp/message.cpp``: WHAD message base class
     - ``src/cpp/discovery/``: WHAD discovery message classes
+    - ``src/cpp/domains/ant/``: WHAD ANT domain message classes
     - ``src/cpp/domains/ble/``: WHAD BLE domain message classes
     - ``src/cpp/domains/dot15d4/``: WHAD IEEE 802.15.4 domain message classes
     - ``src/cpp/domains/esb/``: WHAD ESB domain message classes

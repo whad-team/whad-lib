@@ -17,6 +17,7 @@ WHAD C/C++ Library documentation
     c/parsing
     c/discovery
     c/generic
+    c/ant
     c/ble
     c/dot15d4
     c/esb
@@ -31,6 +32,7 @@ WHAD C/C++ Library documentation
     cpp/parsing
     cpp/discovery
     cpp/generic
+    cpp/ant
     cpp/ble
     cpp/dot15d4
     cpp/esb
