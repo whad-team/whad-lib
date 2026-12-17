@@ -15,8 +15,10 @@ namespace whad::ble {
         public:
             PeripheralMode(BleMsg &message);
             PeripheralMode(uint8_t *pAdvData, unsigned int advDataLength, uint8_t *pScanRsp, unsigned int scanRspLength, Csa csa);
-            PeripheralMode(uint8_t *pAdvData, unsigned int advDataLength, uint8_t *pScanRsp, unsigned int scanRspLength,
-                    AdvType type, ChannelMap channelMap, uint16_t interMin, uint16_t interMax, Csa csa);
+            PeripheralMode(uint8_t *pAdvData, unsigned int advDataLength,
+                               uint8_t *pScanRsp, unsigned int scanRspLength,
+                               AdvType type, ChannelMap channelMap, uint16_t interMin,
+                               uint16_t interMax, Csa csa);
 
             uint8_t *getAdvData();
             unsigned int getAdvDataLength();

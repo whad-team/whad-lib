@@ -34,6 +34,7 @@ AdvMode::AdvMode(uint8_t *pAdvData, size_t advDataLength, uint8_t *pScanRsp, siz
  * @param[in]   advDataLength   Size in bytes of the advertising data
  * @param[in]   pScanRsp        Pointer to a byte buffer containing the device scan response data
  * @param[in]   scanRspLength   Size in bytes of the scan response data
+ * @param[in]   csa             Channel Selection Algorithm in use
  **/
 
 AdvMode::AdvMode(AdvType advType, uint16_t interMin, uint16_t interMax, uint8_t *pAdvData, size_t advDataLength, uint8_t *pScanRsp, size_t scanRspLength, ChannelMap channelMap, Csa csa) : BleMsg()
