@@ -24,6 +24,17 @@ Connected::Connected(uint32_t connHandle, BDAddress advAddr, BDAddress initAddr,
     m_phy = phy;
 }
 
+/**
+ * @brief       Connection notification constructor (compatible with v1).
+ * 
+ * @param[in]   connHandle  Connection handle assigned to this connection
+ * @param[in]   advAddr     Advertiser BD address
+ * @param[in]   initAddr    Initiator BD address
+ **/
+
+Connected::Connected(uint32_t connHandle, BDAddress advAddr, BDAddress initAddr)  : Connected(connHandle, advAddr, initAddr)
+{
+}
 
 /**
  * @brief   Pack parameters into a BleMsg.
