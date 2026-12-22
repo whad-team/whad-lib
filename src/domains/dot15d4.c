@@ -1699,6 +1699,48 @@ whad_result_t whad_dot15d4_set_chm_parse(Message *p_message, uint32_t *p_channel
     return WHAD_SUCCESS;
 }
 
+/**
+ * @brief   Create a SetNetworkKey message
+ *
+ * @param[in]       p_message   Pointer to a NanoPb Message structure
+ * @param[in]       key         Pointer to the 16-byte network key
+ *
+ * @retval          WHAD_SUCCESS    Success.
+ * @retval          WHAD_ERROR      Invalid message or key pointer.
+ **/
+whad_result_t whad_dot15d4_set_network_key(Message *p_message, const uint8_t *key)
+{
+    if (p_message == NULL || key == NULL) {
+        return WHAD_ERROR;
+    }
+
+    p_message->which_msg = Message_dot15d4_tag;
+    p_message->msg.dot15d4.which_msg = dot15d4_Message_set_nwk_key_tag; 
+    memcpy(p_message->msg.dot15d4.msg.set_nwk_key.key, key, 16);
+    
+    return WHAD_SUCCESS;
+}
+
+
+/**
+ * @brief   Parse a SetNetworkKey message
+ *
+ * @param[in]       p_message   Pointer to a NanoPb Message structure
+ * @param[in,out]   p_key       Pointer to a 16-byte buffer to receive the key
+ *
+ * @retval          WHAD_SUCCESS    Success.
+ * @retval          WHAD_ERROR      Invalid message/key pointer or bad length.
+ **/
+whad_result_t whad_dot15d4_set_network_key_parse(Message *p_message, uint8_t *p_key)
+{
+    if ((p_message == NULL) || (p_key == NULL)) {
+        return WHAD_ERROR;
+    }
+
+
+    memcpy(p_key, p_message->msg.dot15d4.msg.set_nwk_key.key, 16);
+    return WHAD_SUCCESS;
+}
 
 /**
  * @brief   Create a DiscoveredComm message

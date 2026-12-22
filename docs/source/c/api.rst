@@ -16,6 +16,7 @@ The C API is composed of multiple files:
     - ``inc/generic.h``: header file related to WHAD generic messages
     - ``inc/ringbuf.h``: header file providing a ring buffer implementation
     - ``inc/transport.h``: header file providing the transparent communication layer functions
+    - ``inc/domains/ant.h``: header file related to WHAD ANT domain messages
     - ``inc/domains/ble.h``: header file related to WHAD BLE domain messages
     - ``inc/domains/dot15d4.h``: header file related to WHAD IEEE 802.15.4 domain messages
     - ``inc/domains/esb.h``: header file related to Nordic Semiconductor Enhanced ShockBurst protocol
@@ -27,6 +28,7 @@ The C API is composed of multiple files:
     - ``src/generic.c``: WHAD generic messages creation and parsing
     - ``src/ringbuf.c``: WHAD internal ring buffer implementation
     - ``src/transport.c``: WHAD transparent communication layer
+    - ``src/domains/ant.c``: WHAD ANT messages creation and parsing
     - ``src/domains/ble.c``: WHAD BLE messages creation and parsing
     - ``src/domains/dot15d4.c``: WHAD IEEE 802.15.4 messages creation and parsing
     - ``src/domains/esb.c``: WHAD ESB messages creation and parsing

@@ -29,6 +29,7 @@ namespace whad::dot15d4 {
         EnergyDetectionSampleMsg = WHAD_DOT15D4_NRG_DETECTION_SAMPLE,       /*!< Energy detection sample notification message. */
         RawPduReceivedMsg = WHAD_DOT15D4_RAW_PDU_RECEIVED,                  /*!< Raw PDU received notification message. */
         PduReceivingMsg = WHAD_DOT15D4_PDU_RECEIVED,                        /*!< PDU received notification message. */
+        NetworkKeyMsg = WHAD_DOT15D4_NWK_KEY,                               /*!< Save Network Key */
 
         /* TSCH Commands */
         ConfigureTSCHMsg = WHAD_DOT15D4_CONFIG_TSCH,                        /*!< Enable or disable TSCH. */

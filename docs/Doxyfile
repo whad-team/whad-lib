@@ -916,6 +916,7 @@ INPUT                  =    ../src \
                             ../src/cpp \
                             ../src/cpp/discovery \
                             ../src/cpp/domains \
+                            ../src/cpp/domains/ant \
                             ../src/cpp/domains/ble \
                             ../src/cpp/domains/dot15d4 \
                             ../src/cpp/domains/esb \
@@ -925,6 +926,7 @@ INPUT                  =    ../src \
                             ../inc \
                             ../inc/domains \
                             ../inc/cpp \
+                            ../inc/cpp/ant \
                             ../inc/cpp/ble \
                             ../inc/cpp/discovery \
                             ../inc/cpp/dot15d4 \

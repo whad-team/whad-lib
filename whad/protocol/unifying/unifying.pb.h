@@ -159,7 +159,7 @@ typedef struct _unifying_Message {
         unifying_SendRawCmd send_raw;
         unifying_LogitechDongleModeCmd dongle;
         unifying_LogitechKeyboardModeCmd keyboard;
-        unifying_LogitechKeyboardModeCmd mouse;
+        unifying_LogitechMouseModeCmd mouse;
         unifying_StartCmd start;
         unifying_StopCmd stop;
         /* Notifications */
@@ -382,7 +382,7 @@ X(a, STATIC,   ONEOF,    MESSAGE,  (msg,sniff_pairing,msg.sniff_pairing),  14)
 #define unifying_Message_msg_send_raw_MSGTYPE unifying_SendRawCmd
 #define unifying_Message_msg_dongle_MSGTYPE unifying_LogitechDongleModeCmd
 #define unifying_Message_msg_keyboard_MSGTYPE unifying_LogitechKeyboardModeCmd
-#define unifying_Message_msg_mouse_MSGTYPE unifying_LogitechKeyboardModeCmd
+#define unifying_Message_msg_mouse_MSGTYPE unifying_LogitechMouseModeCmd
 #define unifying_Message_msg_start_MSGTYPE unifying_StartCmd
 #define unifying_Message_msg_stop_MSGTYPE unifying_StopCmd
 #define unifying_Message_msg_jammed_MSGTYPE unifying_Jammed

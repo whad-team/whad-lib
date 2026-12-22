@@ -24,6 +24,10 @@ namespace whad::ble {
             unsigned int getAdvDataLength();
             uint8_t *getScanRsp();
             unsigned int getScanRspLength();
+            AdvType getAdvType();
+            ChannelMap &getChannelMap();
+            uint16_t getIntervalMin();
+            uint16_t getIntervalMax();
             Csa getCsa();
 
             /* Extended advertising PDU */
