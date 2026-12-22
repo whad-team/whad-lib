@@ -93,6 +93,55 @@ RawPdu::RawPdu(uint32_t channel, int32_t rssi, uint32_t conn_handle, uint32_t ac
 }
 
 /**
+ * @brief       Raw PDU constructor, including timestamp, compatible with previous versions.
+ * 
+ * @param[in]   channel             Channel on which this PDU has been received
+ * @param[in]   rssi                Received Signal Strength Indicator
+ * @param[in]   conn_handle         Connection handle
+ * @param[in]   access_address      Access Address of the connection
+ * @param[in]   pdu                 PDU received
+ * @param[in]   crc                 PDU CRC value
+ * @param[in]   crc_validity        Set to true if CRC matches the expected value, false otherwise
+ * @param[in]   timestamp           PDU timestamp (in micro-seconds)
+ * @param[in]   relative_timestamp  PDU relative timestamp (number of micro-seconds in the last connection event)
+ * @param[in]   direction           Direction of the PDU (master -> slave / slave -> master)
+ * @param[in]   processed           Set to true if PDU has been processed by the device, false otherwise
+ * @param[in]   decrypted           Set to true if PDU has been decrypted, false otherwise
+ **/
+
+RawPdu::RawPdu(uint32_t channel, int32_t rssi, uint32_t conn_handle, uint32_t access_address,
+                          PDU pdu, uint32_t crc, bool crc_validity, uint32_t timestamp,
+                          uint32_t relative_timestamp, Direction direction, bool processed,
+                          bool decrypted) : RawPdu(channel, rssi, conn_handle, access_address,
+                              pdu, crc, crc_validity, timestamp, relative_timestamp, direction, processed,
+                              decrypted, Phy::LE1Mbit)
+{
+}
+
+/**
+ * @brief   Raw PDU constructor, no timestamp.
+ * 
+ * @param[in]       channel             Channel on which this PDU has been received
+ * @param[in]       rssi                Received Signal Strength Indicator
+ * @param[in]       conn_handle         Connection handle
+ * @param[in]       access_address      Access Address of the connection
+ * @param[in]       pdu                 Received PDU
+ * @param[in]       crc                 PDU CRC value
+ * @param[in]       crc_validity        Set to true if CRC matches the expected value, false otherwise
+ * @param[in]       direction           Direction of the PDU (master -> slave / slave -> master)
+ * @param[in]       processed           Set to true if PDU has been processed by the device, false otherwise
+ * @param[in]       decrypted           Set to true if PDU has been decrypted, false otherwise
+ **/
+
+RawPdu::RawPdu(uint32_t channel, int32_t rssi, uint32_t conn_handle, uint32_t access_address,
+                           PDU pdu, uint32_t crc, bool crc_validity, Direction direction,
+                           bool processed, bool decrypted) : RawPdu(channel, rssi, conn_handle,
+                               access_address, pdu, crc, crc_validity, direction,
+                               processed, decrypted, Phy::LE1Mbit)
+{
+}
+
+/**
  * @brief   Pack a RawPdu message into a BleMsg.
  **/
 
