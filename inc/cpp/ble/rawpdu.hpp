@@ -20,6 +20,15 @@ namespace whad::ble {
                     PDU pdu, uint32_t crc, bool crc_validity, Direction direction,
                     bool processed, bool decrypted, Phy phy);
 
+            /* Compatibility with versions previous to v3 */
+            RawPdu(uint32_t channel, int32_t rssi, uint32_t conn_handle, uint32_t access_address,
+                    PDU pdu, uint32_t crc, bool crc_validity, uint32_t timestamp,
+                    uint32_t relative_timestamp, Direction direction, bool processed,
+                    bool decrypted);
+            RawPdu(uint32_t channel, int32_t rssi, uint32_t conn_handle, uint32_t access_address,
+                    PDU pdu, uint32_t crc, bool crc_validity, Direction direction,
+                    bool processed, bool decrypted);
+
             uint32_t getChannel();
             int32_t getRssi();
             uint32_t getConnHandle();
