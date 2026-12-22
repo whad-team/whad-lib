@@ -13,6 +13,7 @@ namespace whad::ble {
         public:
             Connected(BleMsg &message);
             Connected(uint32_t connHandle, BDAddress advAddr, BDAddress initAddr, Phy phy);
+            Connected(uint32_t connHandle, BDAddress advAddr, BDAddress initAddr);
 
             /* Getters. */
             uint32_t getConnHandle();

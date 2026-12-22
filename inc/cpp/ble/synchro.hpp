@@ -14,6 +14,8 @@ namespace whad::ble {
             Synchronized(BleMsg &message);
             Synchronized(uint32_t accessAddress, uint32_t crcInit, uint32_t hopInterval,
                             uint32_t hopIncrement, ChannelMap channelMap, Phy phy);
+            Synchronized(uint32_t accessAddress, uint32_t crcInit, uint32_t hopInterval,
+                            uint32_t hopIncrement, ChannelMap channelMap);
 
             uint32_t getAccessAddress();
             uint32_t getCrcInit();
