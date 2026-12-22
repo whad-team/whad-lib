@@ -32,7 +32,7 @@ Connected::Connected(uint32_t connHandle, BDAddress advAddr, BDAddress initAddr,
  * @param[in]   initAddr    Initiator BD address
  **/
 
-Connected::Connected(uint32_t connHandle, BDAddress advAddr, BDAddress initAddr)  : Connected(connHandle, advAddr, initAddr)
+Connected::Connected(uint32_t connHandle, BDAddress advAddr, BDAddress initAddr)  : Connected(connHandle, advAddr, initAddr, whad::ble::Phy::LE1Mbit)
 {
 }
 
